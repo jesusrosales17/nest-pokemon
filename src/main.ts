@@ -11,7 +11,9 @@ async function bootstrap() {
       forbidNonWhitelisted: true,
       transformOptions: {
         exposeUnsetFields: false,
+        enableImplicitConversion: true,
       },
+      transform: true,
     }),
   );
   await app.listen(process.env.PORT ?? 3000);
